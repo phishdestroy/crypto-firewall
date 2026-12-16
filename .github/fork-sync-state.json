@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-15T06:49:30.489256+00:00",
+  "checked_at": "2026-12-16T04:25:22.892951+00:00",
   "upstream": "chartingshow/crypto-firewall",
   "upstream_branch": "master",
-  "upstream_commit": "bb7ebc5594a8cb15ec290585bb5a58ea9e7e7822",
+  "upstream_commit": "ea78d18d90e41b3be4878505160f474a538273b0",
   "version": 1,
   "workflow_policy": "preserve fork workflows; never import upstream workflows"
 }
